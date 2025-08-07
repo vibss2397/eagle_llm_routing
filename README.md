@@ -41,9 +41,9 @@ For hyperparameter tuning and final testing, we cannot consider ties so the foll
 
 ### Performance Results
 - **Optimal P'**: 0.2
-- **Paper's P=0.5**: [Test accuracy]  
-- **Optimized P'**: [Test accuracy]
-- **Improvement**: [Difference]
+- **Paper's P=0.5**: 63.06
+- **Optimized P'**: 61.05
+- **Improvement**: -2.
 
 ### Limitations & Observations
 - **Validation Instability**: Grid search results vary across runs due to small effective sample size (122 non-tied samples)
