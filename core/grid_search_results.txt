@@ -1,0 +1,5 @@
+# when the validation set with ties is used
+p = 0.6, accuracy = 0.94
+
+# when the validation set without ties is used
+p = 0.2, accuracy=0.69

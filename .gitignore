@@ -1,0 +1,14 @@
+__pycache__/
+.env
+
+# remove all dataset files
+train.csv
+val_no_ties.csv
+val_with_ties.csv
+test.csv
+# remove all output files
+train_embedded.pkl
+val_no_ties_embedded.pkl
+val_w_ties_embedded.pkl
+test_embedded.pkl
+archive/
